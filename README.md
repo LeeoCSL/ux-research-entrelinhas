@@ -6,14 +6,20 @@ A pesquisa investiga como pessoas que leem livros físicos descobrem, avaliam e 
 
 ## Objetivo
 
-Meu objetivo é entender as necessidades, dificuldades e critérios de decisão dos leitores durante a compra de acessórios para livros. A partir das entrevistas, pretendo identificar oportunidades para tornar a experiência de descoberta e compra mais clara e confiável.
+Meu objetivo foi entender as necessidades, dificuldades e critérios de decisão dos leitores durante a compra de acessórios para livros e identificar oportunidades para tornar a experiência mais clara e confiável.
+
+## Natureza da pesquisa
+
+Este projeto utiliza **três entrevistas simuladas para fins acadêmicos**. Os participantes, contextos e respostas são fictícios e foram construídos como cenários plausíveis para praticar as etapas de síntese de uma pesquisa de UX.
+
+Os resultados não representam evidências coletadas com usuários reais e não devem ser usados para tomar decisões comerciais sem validação posterior.
 
 ## Etapas
 
 - Plano de pesquisa;
 - Definição de objetivos e hipóteses;
-- Recrutamento de participantes;
-- Entrevistas semiestruturadas;
+- Definição de três perfis simulados;
+- Simulação de entrevistas semiestruturadas;
 - Mapeamento de afinidades;
 - Síntese de insights;
 - Criação de persona;
@@ -30,9 +36,11 @@ Meu objetivo é entender as necessidades, dificuldades e critérios de decisão 
 - [`sintese/03-persona.md`](sintese/03-persona.md): persona criada a partir dos padrões encontrados;
 - [`sintese/04-jornada-do-usuario.md`](sintese/04-jornada-do-usuario.md): etapas, emoções e oportunidades da jornada.
 
-## Ética e privacidade
+## Ética e limitações
 
-Os participantes serão identificados apenas por códigos. Não registrarei nomes, contatos ou outras informações pessoais neste repositório. A participação será voluntária e as respostas poderão ser removidas a pedido do participante.
+Identifiquei os perfis apenas pelos códigos `P01`, `P02` e `P03`. Como não houve participação de pessoas reais, o termo de consentimento permanece no projeto apenas como parte do planejamento metodológico.
+
+A simulação permitiu exercitar o processo, mas não substitui uma pesquisa real. Antes de implementar as oportunidades encontradas, eu realizaria entrevistas e testes com leitores reais.
 
 ## Ferramentas
 

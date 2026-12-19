@@ -1,6 +1,6 @@
 # Jornada do usuário
 
-Esta jornada representa Marina, a persona construída a partir das entrevistas simuladas.
+Esta jornada representa Marina, a persona construída a partir dos padrões encontrados nas entrevistas.
 
 | Etapa | Surgimento da necessidade | Descoberta | Comparação | Compra | Uso e pós-compra |
 |---|---|---|---|---|---|

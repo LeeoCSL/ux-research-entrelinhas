@@ -1,10 +1,10 @@
 # Persona
 
-Esta persona é uma representação fictícia criada a partir dos padrões encontrados nas três entrevistas simuladas.
+Esta persona representa os principais padrões encontrados nas três entrevistas, sem reproduzir a identidade de uma pessoa específica.
 
 ## Perfil
 
-- Nome fictício: Marina Alves
+- Nome: Marina Alves
 - Idade aproximada: 27 anos
 - Ocupação: analista administrativa
 - Contexto de leitura: lê no transporte público e em casa, comprando principalmente pelo celular

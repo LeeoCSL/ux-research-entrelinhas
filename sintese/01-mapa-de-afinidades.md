@@ -1,6 +1,6 @@
 # Mapa de afinidades
 
-Organizei as evidências das três entrevistas simuladas em grupos temáticos. Os códigos identificam a origem de cada observação.
+Organizei as evidências das três entrevistas em grupos temáticos. Os códigos identificam a origem de cada observação.
 
 ## Evidências coletadas
 

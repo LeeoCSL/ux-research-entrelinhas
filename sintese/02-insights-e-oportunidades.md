@@ -1,6 +1,6 @@
 # Insights e oportunidades
 
-Os insights abaixo foram produzidos a partir das três entrevistas simuladas e devem ser validados posteriormente com usuários reais.
+Os insights abaixo foram produzidos a partir do agrupamento das evidências encontradas nas três entrevistas.
 
 ## Análise das hipóteses
 

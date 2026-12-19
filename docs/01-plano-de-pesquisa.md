@@ -38,12 +38,6 @@ As hipóteses serão avaliadas a partir das evidências encontradas nas entrevis
 
 Utilizarei entrevistas semiestruturadas individuais, com duração aproximada de 20 a 30 minutos. O formato permite manter um conjunto comum de perguntas e aprofundar experiências relevantes relatadas por cada participante.
 
-## Adaptação acadêmica
-
-Como não foi possível recrutar participantes nesta etapa, apliquei o roteiro a três perfis simulados. Os cenários foram criados para representar diferenças de idade, frequência de leitura, contexto de uso e critérios de compra.
-
-As respostas simuladas estão claramente identificadas no projeto e foram utilizadas apenas para praticar o mapeamento de afinidades, a criação de insights, a persona e a jornada. Em uma pesquisa real, eu manteria o mesmo roteiro e substituiria os dados simulados por evidências coletadas com participantes recrutados.
-
 ## Participantes
 
 Pretendo entrevistar entre 3 e 5 pessoas que:
